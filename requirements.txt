@@ -1,0 +1,4 @@
+# Chat App - Console Application
+# This application uses only Python standard library modules
+# No external dependencies required
+# Python 3.6+ required
